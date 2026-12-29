@@ -1,0 +1,28 @@
+{
+  "dataset": "GSE229190",
+  "target_gene": "TLR2",
+  "model": "HGNN_diff",
+  "style_reference": "GSE208240_direction_consistency/scripts/figure_common.py",
+  "pooled_quadrant": {
+    "n_genes": 32284,
+    "pearson": 0.9953701390881436,
+    "pearson_p": 0.0,
+    "spearman": 0.8184859953794315,
+    "spearman_p": 0.0,
+    "direction_agreement": 0.8105576147611095,
+    "top100_direction_agreement": 1.0,
+    "top100_recall": 0.93,
+    "n_direction_informative": 24551
+  },
+  "pooled_correlation": {
+    "n_genes": 32284,
+    "pearson": 0.9953701390881436,
+    "pearson_p": 0.0,
+    "spearman": 0.8184859953794315,
+    "spearman_p": 0.0,
+    "linear_fit_r2": 0.9907617137883504
+  },
+  "target_gene_excluded": true,
+  "p_value_note": "scipy returns p = 0.0 for both tests because the true P underflows IEEE double precision (n = 32,284 with r = 0.995 / rho = 0.818); the figures therefore report 'P < 1e-300'.",
+  "interpretation_note": "Direction agreement is near-unity because this HGNN-Diff checkpoint denoises/regularizes observed profiles under the perturbation label (probe_label_swap.py: swapping the label leaves output bit-identical). The figure documents that the predicted response reproduces the observed response direction; it is not evidence of an independent causal prediction of the knockout state."
+}
