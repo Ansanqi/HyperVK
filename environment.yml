@@ -1,0 +1,21 @@
+name: aicell-models
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.8.0
+  - anndata=0.12.10
+  - h5py=3.15.1
+  - matplotlib
+  - ipykernel
+  - jupyterlab
+  - seaborn
+  - openpyxl
+  - tqdm=4.67.3
+  - psutil=7.2.2
+  - pip
+  - pip:
+      - torch==2.10.0

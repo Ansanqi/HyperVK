@@ -1,0 +1,12 @@
+# CPU example, Python 3.12
+torch==2.11.0
+numpy==2.4.3
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+anndata==0.12.10
+h5py==3.16.0
+matplotlib==3.10.8
+tqdm==4.67.3
+ipykernel>=6,<8
+jupyterlab>=4,<5
